@@ -22,7 +22,7 @@ body {
 
 .card {
   background-color: var(--card-background);
-  width: 1020px;
+  max-width: 1020px;
   border-radius: 10px;
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -37,7 +37,7 @@ h1 {
   color: var(--main-heading);
   font-size: 36px;
   font-weight: 700;
-  line-height: 1.2;
+  line-height: 1.4;
 }
 
 h1 span {
@@ -45,14 +45,14 @@ h1 span {
 }
 
 .card-text > p {
-  margin-top: 25px;
+  margin-top: 20px;
   line-height: 1.7;
 }
 
 .stats {
   display: flex;
   justify-content: space-between;
-  margin-top: 70px;
+  margin-top: 60px;
 }
 
 h2 {
