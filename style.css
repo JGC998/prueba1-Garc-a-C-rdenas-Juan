@@ -18,11 +18,12 @@ body {
   align-items: center;
   min-height: 100vh;
   font-size: 15px;
+  padding: 20px;
 }
 
 .card {
   background-color: var(--card-background);
-  max-width: 1020px;
+  width: 1200px;
   border-radius: 10px;
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -47,6 +48,7 @@ h1 span {
 .card-text > p {
   margin-top: 20px;
   line-height: 1.7;
+  width: 350px;
 }
 
 .stats {
@@ -86,4 +88,35 @@ h2 {
   height: 100%;
   background-color: var(--accent);
   opacity: 0.5;
+}
+
+@media (max-width: 768px) {
+  .card {
+    grid-template-columns: 1fr;
+    text-align: center;
+    max-width: 400px;
+  }
+
+  .card-image {
+    grid-row: 1;
+    height: 300px;
+    background-image: url(./images/image-header-mobile.jpg);
+  }
+
+  .card-text {
+    padding: 40px;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+
+  .stats {
+    flex-direction: column;
+    margin-top: 40px;
+  }
+
+  .stat {
+    margin-top: 30px;
+  }
 }
